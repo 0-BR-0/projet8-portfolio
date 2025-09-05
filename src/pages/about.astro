@@ -1,0 +1,54 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Ava from '@src/assets/img/ava.jpg';
+import Prose from '../components/Prose.astro';
+
+---
+
+<BaseLayout
+	title="About Me"
+	description="Lorem ipsum dolor sit amet"
+>
+  <div class='container'>
+		<main class='prose text-lg dark:prose-invert'>
+      <article>
+        <div class='w-full md:flex md:items-center gap-16 mb-10'>
+          <div class="text-pretty leading-9">
+            <h1 class="text-4xl font-bold mb-4">À propos de moi</h1>
+            <Prose>
+              <div class="text-lg">
+                <p>Je m'appelle <strong>Brice</strong>, développeur web basé à Paris.</p>
+                <p>J'ai suivi une formation de Développeur Web chez OpenClassrooms, où j'ai acquis des compétences solides tant sur le front-end (React, HTML, CSS, JavaScript) que sur le back-end (Node.js, Express, API REST).</p>
+                <p>Aujourd’hui, je suis à la <strong>recherche d’un poste en tant que développeur web</strong>, dans une entreprise où je pourrai mettre mes compétences en pratique, résoudre des problèmes concrets et continuer à apprendre au contact d’une équipe expérimentée.</p>
+                <p>Je suis également ouvert aux <strong>missions freelance ou collaborations ponctuelles</strong>, notamment sur des projets React, JavaScript, ou Node.js.</p>
+              </div>
+            </Prose>
+          </div>
+          <Image src={Ava} alt="Muhammad Syakirurohman" width={300}  class="rounded-3xl rotate-3 mx-4 md:mx-0"/>
+        </div>     
+        <div>
+<p>
+  Ce qui me distingue :
+</p>
+
+<ul>
+  <li>
+    Une <strong>curiosité constante</strong>.
+  </li>
+  <li>
+    Un <strong>esprit d’analyse</strong>, car je préfère <strong>comprendre en profondeur</strong> plutôt qu’apprendre par cœur.
+  </li>
+  <li>
+    Une grande <strong>adaptabilité</strong>, ce qui me permet de m’intégrer rapidement à de nouveaux projets, outils ou équipes.
+  </li>
+</ul>
+            <p>Pour me contacter : <strong>ramdani.brice@outlook.com</strong></p>
+
+
+        </div>
+        </article>
+      </article>
+    </main>
+  </div>
+</BaseLayout>
